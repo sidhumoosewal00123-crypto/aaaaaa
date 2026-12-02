@@ -1,0 +1,6 @@
+{
+  "name": "Tasawur Hostel",
+  "description": "Complete hostel management system with resident, room, rent, pricing, staff, accounting, printing, backups, and Tasawur AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
